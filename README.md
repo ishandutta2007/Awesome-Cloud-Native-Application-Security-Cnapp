@@ -1,27 +1,19 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Cloud-Native Application Security (CNAPP) Banner" width="100%" />
+</p>
+
 # Awesome-Cloud-Native-Application-Security-Cnapp
 
-## Top Cloud-Native Application Security (CNAPP) Tools Ecosystem
-
-
+## 🛡️ Top Cloud-Native Application Security (CNAPP) Tools Ecosystem
 
 <p align="center">
-
-  <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
-
-  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-  <img src="https://shields.io" alt="Stars"/>
-
-  <img src="https://shields.io" alt="Forks"/>
-
-  <img src="https://shields.io" alt="Issues"/>
-
-  <img src="https://shields.io" alt="License"/>
-
-  <img src="https://shields.io" alt="PRs Welcome"/>
-
-  <a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Native-Application-Security-Cnapp/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Native-Application-Security-Cnapp?style=flat-square" alt="Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Native-Application-Security-Cnapp/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Native-Application-Security-Cnapp?style=flat-square" alt="Forks"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Native-Application-Security-Cnapp/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Cloud-Native-Application-Security-Cnapp?style=flat-square" alt="Issues"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Native-Application-Security-Cnapp/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Cloud-Native-Application-Security-Cnapp?style=flat-square" alt="License"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Native-Application-Security-Cnapp/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 
@@ -174,3 +166,33 @@ Below is a detailed comparison of commercial Cloud-Native Application Protection
 | **[open-policy-agent/gatekeeper](https://github.com/open-policy-agent/gatekeeper)** | [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/gatekeeper?style=social&color=white)](https://github.com/open-policy-agent/gatekeeper/stargazers) | Kubernetes Policy Engine | Policy controller for Kubernetes powered by Open Policy Agent (OPA) and Rego. |
 | **[cartography-cncf/cartography](https://github.com/cartography-cncf/cartography)** | [![GitHub stars](https://img.shields.io/github/stars/cartography-cncf/cartography?style=social&color=white)](https://github.com/cartography-cncf/cartography/stargazers) | Cloud Asset & Attack Graph | CNCF Python tool that consolidates infrastructure assets and their relationships in a Neo4j graph. |
 | **[kubearmor/KubeArmor](https://github.com/kubearmor/KubeArmor)** | [![GitHub stars](https://img.shields.io/github/stars/kubearmor/KubeArmor?style=social&color=white)](https://github.com/kubearmor/KubeArmor/stargazers) | eBPF Runtime Enforcement | Cloud-native runtime security enforcement system using LSMs and eBPF to restrict pod/container behavior. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Native-Application-Security-Cnapp&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Native-Application-Security-Cnapp&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Cloud-Native Application Security (CNAPP)**! 🙏
+
+If you find this curated directory helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute your favorite cloud-native security tools
+- 📢 **Share** it with your DevSecOps, Cloud Security, and Kubernetes communities
+- ☕ **Buy me a coffee / Sponsor** on [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Feel free to open an issue or submit a Pull Request to add new CNAPP platforms, open-source security tools, or updated pricing/feature details.
+
+---
+
+## ⚖️ Disclaimer
+
+All product names, logos, and brands are property of their respective owners. Pricing and valuation figures are based on publicly available information and are subject to change.
